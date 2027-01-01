@@ -13,14 +13,14 @@
   "dependencies": {
     "@lupus/core": "workspace:*",
     "@lupus/net": "workspace:*",
-    "three": "^0.187.0",
-    "vue": "^3.5.44"
+    "three": "^0.188.0",
+    "vue": "^3.5.48"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
-    "@types/three": "^0.187.0",
-    "@vitejs/plugin-vue": "^6.0.10",
-    "vite": "^8.3.5",
-    "vue-tsc": "^3.3.14"
+    "@types/node": "^26.6.12",
+    "@types/three": "^0.188.0",
+    "@vitejs/plugin-vue": "^6.1.2",
+    "vite": "^8.4.6",
+    "vue-tsc": "^3.4.5"
   }
 }
